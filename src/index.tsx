@@ -2,8 +2,14 @@ import React, { useEffect, useState } from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App'
 import { initI18n } from './locales/i18n'
-import { bitable } from '@lark-base-open/js-sdk'
+import { bitable, dashboard, bridge, ui, base } from '@lark-base-open/js-sdk'
 import { Spin } from '@douyinfe/semi-ui'
+
+(window as any).bitable = bitable;
+(window as any).dashboard = dashboard;
+(window as any).bridge = bridge;
+(window as any).ui = ui;
+(window as any).base = base;
 
 ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
     <LoadApp />
